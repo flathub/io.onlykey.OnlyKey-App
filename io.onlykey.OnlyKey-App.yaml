@@ -54,8 +54,8 @@ modules:
         path: setup-account-count.patch
         dest: onlykey-app
       - type: archive
-        url: https://dl.nwjs.io/v0.121.0/nwjs-v0.121.0-linux-x64.tar.gz
-        sha256: ef763dd2a0c4bf30780a1663ea3f550ed9867b7afcf4b91a07419b0fd90b670f
+        url: https://dl.nwjs.io/v0.123.0/nwjs-v0.123.0-linux-x64.tar.gz
+        sha256: 69e070ad3ce56116bef84146336b42440d0758f83370d3086634c18d628d2e3b
         dest: nwjs
         only-arches:
           - x86_64
@@ -65,8 +65,8 @@ modules:
           version-query: .stable | ltrimstr("v")
           url-query: '"https://dl.nwjs.io/\(.stable)/nwjs-\(.stable)-linux-x64.tar.gz"'
       - type: archive
-        url: https://dl.nwjs.io/v0.121.0/nwjs-v0.121.0-linux-arm64.tar.gz
-        sha256: db0d779bcf9df1df2b067b0ad0ca2a3bbc1335d03fc15d431f71e3df35a59f5e
+        url: https://dl.nwjs.io/v0.123.0/nwjs-v0.123.0-linux-arm64.tar.gz
+        sha256: 0504b0118ec788265bcfa14a2415c246f2fe53009a236e92f4ab26fe6f1d3acc
         dest: nwjs
         only-arches:
           - aarch64
